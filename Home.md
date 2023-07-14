@@ -10,7 +10,7 @@
 
 [02.dumbサーバー](02.dumbサーバー)
 
-[03.サーバーのsupervise](03.サーバーのsupervise)
+[03.サーバーのsupervise](03.サーバーのsupervise) -> 最悪できなくてもOK、応用変あたりにもっていくのを検討
 
 ## HTTPサーバー作成
 
