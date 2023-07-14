@@ -17,7 +17,7 @@
 [04.httpサーバー](04.httpサーバー)
 
 TODO: 要相談/時間的にこれ以上はきびしいか？
-TODO: 対応できそうなら、画像表示のセクション(https://github.com/ohr486/ElixirHandsOn20220326/wiki/06.httpサーバー)を追加
+TODO: 対応できそうなら、[画像表示のセクション](https://github.com/ohr486/ElixirHandsOn20220326/wiki/06.httpサーバー)を追加
 
 ## 応用問題
 
