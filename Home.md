@@ -10,7 +10,7 @@
 
 [02.dumbサーバー](02.dumbサーバー)
 
-[03.Supervisorへの組み込み]
+[03.サーバーのsupervise](03.サーバーのsupervise)
 
 ## HTTPサーバー作成
 
