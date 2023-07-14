@@ -8,7 +8,7 @@
 
 [01.elixirアプリの作成](01.elixirアプリの作成)
 
-[02.dumbサーバー1](02.dumbサーバー)
+[02.dumbサーバー](02.dumbサーバー)
 
 [03.Supervisorへの組み込み]
 
