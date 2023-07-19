@@ -10,8 +10,6 @@
 
 [02.dumbサーバー](02.dumbサーバー)
 
-[03.サーバーのsupervise](03.サーバーのsupervise) -> 最悪できなくてもOK、応用変あたりにもっていくのを検討
-
 ## HTTPサーバー作成
 
 [04.httpサーバー](04.httpサーバー)
@@ -21,5 +19,4 @@ TODO: 対応できそうなら、[画像表示のセクション](https://github
 
 ## 応用問題
 
-TODO
-
+[05.サーバーのsupervise](05.サーバーのsupervise)
