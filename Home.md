@@ -14,7 +14,7 @@
 
 [03.httpサーバー](03.httpサーバー)
 
-[04.httpサーバー2](03.httpサーバー2)
+[04.httpサーバー2](04.httpサーバー2)
 
 TODO: 要相談/時間的にこれ以上はきびしいか？
 TODO: 対応できそうなら、[画像表示のセクション](https://github.com/ohr486/ElixirHandsOn20220326/wiki/06.httpサーバー3)を追加
